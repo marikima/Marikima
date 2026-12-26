@@ -1,0 +1,73 @@
+[
+ {
+  "id": "backend-seguro",
+  "nombre": "Backend seguro",
+  "frase": "APIs y servicios con autenticación, control de acceso, validaciones y pruebas de seguridad.",
+  "stack": [
+   "java",
+   "spring",
+   "postgres",
+   "docker"
+  ],
+  "repo": null,
+  "estado": "pronto"
+ },
+ {
+  "id": "full-stack",
+  "nombre": "Aplicaciones Full Stack",
+  "frase": "Aplicaciones completas que conectan interfaces, servicios y bases de datos.",
+  "stack": [
+   "typescript",
+   "react",
+   "next",
+   "postgres"
+  ],
+  "repo": null,
+  "estado": "pronto"
+ },
+ {
+  "id": "agentes",
+  "nombre": "Sistemas multiagente",
+  "frase": "Agentes especializados que automatizan procesos y colaboran en el desarrollo.",
+  "stack": [
+   "claude",
+   "python",
+   "n8n"
+  ],
+  "repo": null,
+  "estado": "pronto"
+ },
+ {
+  "id": "levitador",
+  "nombre": "Levitador IA + ESP32",
+  "frase": "Inteligencia artificial para explorar el control de un levitador neumático.",
+  "stack": [
+   "llama",
+   "python",
+   "esp32"
+  ],
+  "repo": null,
+  "estado": "academico"
+ },
+ {
+  "id": "phone-scanner",
+  "nombre": "Phone Scanner",
+  "frase": "Análisis y monitoreo de patrones de uso de smartphones.",
+  "stack": [
+   "flutter",
+   "dart"
+  ],
+  "repo": null,
+  "estado": "academico"
+ },
+ {
+  "id": "salud-mental",
+  "nombre": "Alertas en salud mental",
+  "frase": "Machine Learning para identificar alertas tempranas en estudiantes universitarios.",
+  "stack": [
+   "python"
+  ],
+  "repo": null,
+  "estado": "academico"
+ }
+]
