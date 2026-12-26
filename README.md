@@ -12,7 +12,7 @@
 
 <picture><img src="assets/poster.svg" align="right" width="37%" alt="Póster cyberpunk de Tito y Pulgoso, mis dos gatos y compañeros especiales, entre Makima e Itachi"></picture>
 
-Soy desarrolladora de software de Medellín, Colombia. Actualmente curso Ingeniería Informática y estoy construyendo mi camino como desarrolladora **Full Stack**, con una base sólida en **Backend** y un interés especial en la **ciberseguridad** y la **inteligencia artificial**.
+Soy desarrolladora de software. Actualmente curso Ingeniería Informática y estoy construyendo mi camino como desarrolladora **Full Stack**, con una base sólida en **Backend** y un interés especial en la **ciberseguridad** y la **inteligencia artificial**.
 
 Trabajo principalmente con **Java, Spring Boot y PostgreSQL** en el desarrollo de servicios, APIs y lógica de negocio. Al mismo tiempo, estoy ampliando mis conocimientos en tecnologías frontend como TypeScript, React y Next.js para construir aplicaciones completas, desde la interfaz hasta la base de datos.
 
@@ -22,7 +22,7 @@ También disfruto explorar nuevas formas de trabajar con inteligencia artificial
 
 Me considero una persona curiosa, comprometida y adaptable. Me gusta aprender, compartir conocimientos, escuchar otras perspectivas y encontrar soluciones junto a otras personas. No me aferro a una sola tecnología ni a una metodología: me adapto a las necesidades de cada proyecto y disfruto los retos que me permiten crecer.
 
-Fuera del código me apasionan la música y el anime. También disfruto comer sushi, leer, escribir, aprender cosas nuevas y estar con mi familia.
+Fuera del código me apasionan la música y el anime. También disfruto comer sushi, leer, jugar videojuegos, aprender cosas nuevas y estar con mi familia.
 
 <br clear="right">
 
