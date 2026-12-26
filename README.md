@@ -5,7 +5,7 @@
 <a href="https://www.linkedin.com/in/mariana-moreno-duque-90103a203"><img src="assets/botones/linkedin.svg" height="58" alt="Conecta conmigo en LinkedIn"></a>
 </p>
 
-<p align="center"><a href="#acerca"><img src="assets/mapa/acerca.svg" width="16%" alt="Ir a Acerca de mí"></a><a href="#proyectos"><img src="assets/mapa/proyectos.svg" width="16%" alt="Ir a Proyectos"></a><a href="#construir"><img src="assets/mapa/construir.svg" width="16%" alt="Ir a Lo que me gusta construir"></a><a href="#herramientas"><img src="assets/mapa/herramientas.svg" width="16%" alt="Ir a Herramientas"></a><a href="#experiencia"><img src="assets/mapa/experiencia.svg" width="16%" alt="Ir a Experiencia"></a><a href="#contacto"><img src="assets/mapa/contacto.svg" width="16%" alt="Ir a Contacto"></a></p>
+<p align="center"><a href="#user-content-acerca"><img src="assets/mapa/acerca.svg" width="16%" alt="Ir a Acerca de mí"></a><a href="#user-content-proyectos"><img src="assets/mapa/proyectos.svg" width="16%" alt="Ir a Proyectos"></a><a href="#user-content-construir"><img src="assets/mapa/construir.svg" width="16%" alt="Ir a Lo que me gusta construir"></a><a href="#user-content-herramientas"><img src="assets/mapa/herramientas.svg" width="16%" alt="Ir a Herramientas"></a><a href="#user-content-experiencia"><img src="assets/mapa/experiencia.svg" width="16%" alt="Ir a Experiencia"></a><a href="#user-content-contacto"><img src="assets/mapa/contacto.svg" width="16%" alt="Ir a Contacto"></a></p>
 
 <a id="acerca"></a>
 <h2><picture><img src="assets/titulos/acerca.svg" width="100%" alt="Acerca de mí"></picture></h2>
